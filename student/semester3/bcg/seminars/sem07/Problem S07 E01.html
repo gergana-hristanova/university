@@ -84,12 +84,23 @@
 
 			scene.add( new THREE.AmbientLight( 'gold' ) );
 			
-			// във функцията drawFrame реализирайте исканото
-			// движение и спиране на топката
+			var v = new THREE.Vector3(x2 - x1, y2 - y1, z2 - z1);
+
+			var n = 200; // count of steps
+			var vn = new THREE.Vector3(v.x / n, v.y / n, v.z / n);
+
 			function drawFrame( t )
 			{
+				if (n)
+				{
+					ball.position.x += vn.x;
+					ball.position.y += vn.y;
+					ball.position.z += vn.z;
+					n--;
+				}
+
 				scene.rotation.y = t/3000;
-				
+
 				renderer.render( scene, camera );
 			}
 			

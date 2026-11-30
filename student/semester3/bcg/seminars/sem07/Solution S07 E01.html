@@ -86,10 +86,10 @@
 			scene.add( new THREE.AmbientLight( 'gold' ) );
 			
 			// вектор на движението
-			var v = new THREE.Vector3( x2-x1, y2-y1, z2-z1 );
+			var v = THREE.Vector3( x2-x1, y2-y1, z2-z1 );
 
 			var n = 200; // брой стъпки
-			var vn = new THREE.Vector3( v.x/n, v.y/n, v.z/n ); // вектор на една стъпка
+			var vn = THREE.Vector3( v.x/n, v.y/n, v.z/n ); // вектор на една стъпка
 			
 			function drawFrame( t )
 			{
