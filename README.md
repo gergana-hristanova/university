@@ -23,7 +23,7 @@ university
 │  │  
 │  ├─ semester1  
 │  │  │  
-│  │  ├─ introduction to programming  
+│  │  ├─ [introduction to programming]([https://linktr.ee/gergana.hristanova](https://github.com/gergana-hristanova/university/tree/main/student/semester1/ip))  
 │  │  └  
 │  ├─ semester2
 │  │  │  
