@@ -23,7 +23,7 @@ university
 │  │  
 │  ├─ semester1  
 │  │  │  
-│  │  ├─ [introduction to programming]([https://linktr.ee/gergana.hristanova](https://github.com/gergana-hristanova/university/tree/main/student/semester1/ip))  
+│  │  ├─ introduction to programming
 │  │  └  
 │  ├─ semester2
 │  │  │  
@@ -43,11 +43,11 @@ university
 
 ## 📚 Mandatory Courses
 
-1. Introduction to Programming
-2. Object-oriented Programming
-3. Functional Programming
+1. [Introduction to Programming](https://github.com/gergana-hristanova/university/tree/main/student/semester1/ip)
+2. [Object-oriented Programming](https://github.com/gergana-hristanova/university/tree/main/student/semester2/oop)
+3. [Functional Programming](https://github.com/gergana-hristanova/university/tree/main/student/semester3/fp)
 4. Data Structures and Programming
-5. Basics of Computer Graphics
+5. [Basics of Computer Graphics](https://github.com/gergana-hristanova/university/tree/main/student/semester3/bcg)
 
 ---
 
